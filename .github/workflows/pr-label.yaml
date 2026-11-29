@@ -42,7 +42,7 @@ jobs:
             "select-engine": "nvidia-gpu"
           },
           {
-            "job-queue": "inference-snaps-amd-testing",
+            "job-queue": "202203-30094",
             "provision-data": "distro: noble",
             "select-engine": "amd-gpu"
           }
